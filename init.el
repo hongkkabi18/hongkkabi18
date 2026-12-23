@@ -1,13 +1,14 @@
 ;;; -*- lexical-binding: t -*-
 
 ;; Don't show the splash screen
-(setq inhibit-startup-message t)  ; Comment at end of line!
+(setq inhibit-startup-message t)
 
-;; Turn off some unneeded UI elements
-(global-display-line-numbers-mode 1)
+;; UI elements
 (menu-bar-mode -1)  ; Leave this one on if you're a beginner!
 (tool-bar-mode -1)
 (scroll-bar-mode -1)
+(global-hl-line-mode t)
+(global-display-line-numbers-mode 1)
 
 ;; function
 (defun my-c++-plain-buffer ()
